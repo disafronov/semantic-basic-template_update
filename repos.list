@@ -4,6 +4,7 @@ disafronov/get-ansible-changed-inventories
 disafronov/get-flux2-directories
 disafronov/git-release-updater
 disafronov/greed-is-not-good
+disafronov/greed-is-not-good-contract
 disafronov/local-test
 disafronov/omniroute-hybrid-setup
 disafronov/openclaw-assistant
